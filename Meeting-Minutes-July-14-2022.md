@@ -1,0 +1,6 @@
+- everyone got teal access
+- Eric will put the shiny app under golem framework
+- After that, team will test out
+- Gregory will fix issue #19 in ~ a week
+- (offline) Bev Chin confirmed R consortium account for the ectd gateway is still live, so we are ready for the submission
+- we will aim at finishing pkglite conversion and ADRG writing in ~ 1mon
